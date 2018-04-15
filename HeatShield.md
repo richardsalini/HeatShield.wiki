@@ -8,3 +8,7 @@ The project was inspired by 3D printing, from which an aluminum block (thermal b
 
 # DETAILED HARDWARE DESCRIPTION
 The following figure shows the HeatShield electrical circuit diagram. It is a simple electrical circuit. The meaning of the individual parts of the circuit is given below. The scheme was designed through DIPTrace software (freeware version).
+![schema](https://user-images.githubusercontent.com/38358320/38783464-a8084960-4102-11e8-892e-114c7f417ea8.jpg)
+
+## Electrical circuit (Measuring temperature circuit part)
+
