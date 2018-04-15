@@ -28,4 +28,6 @@ A PCB (printed circuit design) was designed and created through DIPTrace softwar
 # COMPONENTS
 Here is a list of components used in the project.
 
+![components](https://user-images.githubusercontent.com/38358320/38783763-18e9a792-4107-11e8-8b77-0259dcd5be54.png)
+
 
