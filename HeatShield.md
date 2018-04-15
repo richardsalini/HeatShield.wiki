@@ -4,4 +4,4 @@ The project was inspired by 3D printing, from which an aluminum block (thermal b
 
 # 3D VISUALIZATION
 3D model was designed in software CATIA V5R20 (student freeware version).
-
+![](https://ibb.co/kn1QxS)
