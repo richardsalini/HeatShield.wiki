@@ -13,3 +13,7 @@ The following figure shows the HeatShield electrical circuit diagram. It is a si
 ## Electrical circuit (Measuring temperature circuit part)
 ![thermistor](https://user-images.githubusercontent.com/38358320/38783585-43c5a036-4104-11e8-9f2e-d9a2f8d285e8.jpg)
 Dependance of the NTC thermistor at the temperature defines Stein-Hart formula.Due to the fact that only the Beta factor is found in the relevant NTC thermistor documentation. In order to use the NTC thermistor as a temperature sensor it was necessary to use a voltage divider. The voltage divider diagram is shown in the figure below.
+![delicka](https://user-images.githubusercontent.com/38358320/38783616-c34c971a-4104-11e8-9443-cd14d02579ea.jpg)
+
+## Electrical circuit (Heating circuit part)
+Since the materials used in 3D printing have a melting temperature of about 240-260°C, the maximum working temperature of the HeatShield has to be reduced.The maximum working temperature of HeatShield was set at 80°C for safety purposes. The lowering of the temperature was regulated by reducing the voltage using the adjustable LM317T stabilizer.
