@@ -30,4 +30,8 @@ Here is a list of components used in the project.
 
 ![components](https://user-images.githubusercontent.com/38358320/38783763-18e9a792-4107-11e8-8b77-0259dcd5be54.png)
 
+# ABOUT
+This shield was designed and created for the subject of Microcomputers and Microprocessor Technology at the Institute of Automation, Measurement and Applied Informatics. The Institute belongs to the Faculty of Mechanical Engineering (FME), Slovak University of Technology in Bratislava.
+
+
 
