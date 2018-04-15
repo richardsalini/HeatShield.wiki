@@ -11,4 +11,5 @@ The following figure shows the HeatShield electrical circuit diagram. It is a si
 ![schema](https://user-images.githubusercontent.com/38358320/38783464-a8084960-4102-11e8-892e-114c7f417ea8.jpg)
 
 ## Electrical circuit (Measuring temperature circuit part)
-
+![thermistor](https://user-images.githubusercontent.com/38358320/38783585-43c5a036-4104-11e8-9f2e-d9a2f8d285e8.jpg)
+Dependance of the NTC thermistor at the temperature defines Stein-Hart formula.Due to the fact that only the Beta factor is found in the relevant NTC thermistor documentation. In order to use the NTC thermistor as a temperature sensor it was necessary to use a voltage divider. The voltage divider diagram is shown in the figure below.
