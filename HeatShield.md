@@ -4,3 +4,7 @@ The project was inspired by 3D printing, from which an aluminum block (thermal b
 
 # 3D VISUALIZATION
 3D model was designed in software CATIA V5R20 (student freeware version).
+![3d](https://user-images.githubusercontent.com/38358320/38783378-72aa200a-4101-11e8-9ec0-1710ad72d622.jpg)
+
+# DETAILED HARDWARE DESCRIPTION
+The following figure shows the HeatShield electrical circuit diagram. It is a simple electrical circuit. The meaning of the individual parts of the circuit is given below. The scheme was designed through DIPTrace software (freeware version).
